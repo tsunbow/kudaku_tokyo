@@ -1,4 +1,4 @@
-import KudakuTop from "./pages/Top";
+import { KudakuTop } from "./pages/Top";
 
 function App() {
 	return <KudakuTop />;
