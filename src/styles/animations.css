@@ -1,1 +1,12 @@
 /* Shared @keyframes */
+
+@keyframes hero-reveal-in {
+	from {
+		filter: blur(20px);
+		opacity: 0;
+	}
+	to {
+		filter: blur(0);
+		opacity: 1;
+	}
+}
