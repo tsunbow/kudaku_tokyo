@@ -3,7 +3,7 @@ import { Hero } from "../sections/Hero";
 const PlaceholderSection = ({ id, label }: { id: string; label: string }) => (
 	<section
 		id={id}
-		className="relative z-[2] flex min-h-screen items-center justify-center"
+		className="relative z-2 flex min-h-screen items-center justify-center"
 	>
 		<p className="font-ivyora text-2xl italic text-brand">{label}</p>
 	</section>

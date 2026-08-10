@@ -60,14 +60,14 @@ export const Hero = ({ onOpenYoutube }: Props) => {
 	const logoSpRef = useScrollBlur<HTMLImageElement>(LOGO_BLUR);
 
 	return (
-		<section id="hero" className="h-[813px] pc:h-[631px]">
-			<div className="fixed top-0 z-[1] mt-[60px] flex h-screen w-screen items-center justify-center pc:mt-[20vh]">
+		<section id="hero" className="h-203.25 pc:h-157.75">
+			<div className="fixed top-0 z-1 mt-15 flex h-screen w-screen items-center justify-center pc:mt-[20vh]">
 				<div className="relative mx-auto w-full pc:h-full">
 					<img
 						ref={logoSpRef}
 						src={CommonAssets.logoTop}
 						alt="KUDAKU"
-						className="absolute left-[88%] top-[30px] z-[1] w-[11vw] -translate-x-1/2 -translate-y-1/2 transition-[filter,opacity] duration-500 pc:hidden"
+						className="absolute left-[88%] top-7.5 z-1 w-[11vw] -translate-x-1/2 -translate-y-1/2 transition-[filter,opacity] duration-500 pc:hidden"
 					/>
 					<div className="relative mx-auto h-0 w-[54vw] pb-[60vw] pc:w-[34vw] pc:pb-[34.5vw]">
 						<video
@@ -90,7 +90,7 @@ export const Hero = ({ onOpenYoutube }: Props) => {
 					</div>
 					<div
 						ref={kuRef}
-						className="absolute left-0 top-[-75%] aspect-[517/379] w-[86vw] transition-[filter] duration-300 pc:top-[-3%] pc:w-[36vw]"
+						className="absolute left-0 top-[-75%] aspect-517/379 w-[86vw] transition-[filter] duration-300 pc:top-[-3%] pc:w-[36vw]"
 					>
 						<LottieAnimation
 							animationData={CommonAssets.kuJson}
@@ -100,7 +100,7 @@ export const Hero = ({ onOpenYoutube }: Props) => {
 					</div>
 					<div
 						ref={daRef}
-						className="absolute left-0 top-[calc(58vw_+_14px)] aspect-[287/224] w-[39vw] transition-[filter] duration-300 pc:top-[calc(18vw_+_13px)] pc:w-[20vw]"
+						className="absolute left-0 top-[calc(58vw+14px)] aspect-287/224 w-[39vw] transition-[filter] duration-300 pc:top-[calc(18vw+13px)] pc:w-[20vw]"
 					>
 						<LottieAnimation
 							animationData={CommonAssets.daJson}
@@ -110,7 +110,7 @@ export const Hero = ({ onOpenYoutube }: Props) => {
 					</div>
 					<div
 						ref={ku2Ref}
-						className="absolute right-0 top-[calc(53vw_+_17px)] aspect-[449/360] w-[63vw] transition-[filter] duration-300 pc:top-[calc(16vw_+_22px)] pc:w-[31.2vw]"
+						className="absolute right-0 top-[calc(53vw+17px)] aspect-449/360 w-[63vw] transition-[filter] duration-300 pc:top-[calc(16vw+22px)] pc:w-[31.2vw]"
 					>
 						<LottieAnimation
 							animationData={CommonAssets.ku2Json}
@@ -122,18 +122,18 @@ export const Hero = ({ onOpenYoutube }: Props) => {
 						ref={creativeRef}
 						src={CommonAssets.creativeArea}
 						alt="Creative area"
-						className="absolute left-[14%] top-[calc(35vh_-_200px)] aspect-[116/56] w-[17vw] transition-[filter] duration-300 pc:left-auto pc:right-[20%] pc:top-[5vw] pc:w-[8vw]"
+						className="absolute left-[14%] top-[calc(35vh-200px)] aspect-116/56 w-[17vw] transition-[filter] duration-300 pc:left-auto pc:right-[20%] pc:top-[5vw] pc:w-[8vw]"
 					/>
 					<button
 						type="button"
 						onClick={onOpenYoutube}
-						className="absolute bottom-[3%] left-[9%] h-[43px] w-[122px] pc:hidden"
+						className="absolute bottom-[3%] left-[9%] h-10.75 w-30.5 pc:hidden"
 					>
 						<img src={SPAssets.playConceptSp} alt="Play concept" />
 					</button>
 				</div>
 			</div>
-			<nav className="fixed right-0 top-[5vw] z-20 flex w-[30vw] flex-col items-end gap-3 px-[7px] pc:top-[56px] pc:w-[16vw] pc:max-w-[112px] pc:gap-[18px]">
+			<nav className="fixed right-0 top-[5vw] z-20 flex w-[30vw] flex-col items-end gap-3 px-1.75 pc:top-14 pc:w-[16vw] pc:max-w-28 pc:gap-4.5">
 				<NavItem
 					label="Statement"
 					onClick={() => scrollToSection("statement")}
