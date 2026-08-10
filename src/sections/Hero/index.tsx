@@ -62,12 +62,6 @@ export const Hero = ({ onOpenYoutube }: Props) => {
 	return (
 		<section id="hero" className="h-[813px] pc:h-[631px]">
 			<div className="fixed top-0 z-[1] mt-[60px] flex h-screen w-screen items-center justify-center pc:mt-[20vh]">
-				<img
-					ref={creativeRef}
-					src={CommonAssets.creativeArea}
-					alt="Creative area"
-					className="absolute left-[14%] top-[calc(35vh_-_200px)] aspect-[116/56] w-[17vw] transition-[filter] duration-300 pc:left-auto pc:right-[20%] pc:top-[5vw] pc:w-[8vw]"
-				/>
 				<div className="relative mx-auto w-full pc:h-full">
 					<img
 						ref={logoSpRef}
@@ -83,7 +77,7 @@ export const Hero = ({ onOpenYoutube }: Props) => {
 							muted
 							playsInline
 							onAnimationEnd={() => setIntroDone(true)}
-							className={`absolute left-1/2 top-1/2 h-[105%] w-[134%] -translate-x-1/2 -translate-y-1/2 object-cover transition-[filter] duration-300 ${introDone ? "" : "animate-hero-reveal-in"}`}
+							className={`absolute left-1/2 top-1/2 h-[105%] w-[134%] max-w-none -translate-x-1/2 -translate-y-1/2 object-cover transition-[filter] duration-300 ${introDone ? "" : "animate-hero-reveal-in"}`}
 						>
 							<source src={CommonAssets.trimVideo} type="video/mp4" />
 						</video>
@@ -124,6 +118,12 @@ export const Hero = ({ onOpenYoutube }: Props) => {
 							className="h-full w-full"
 						/>
 					</div>
+					<img
+						ref={creativeRef}
+						src={CommonAssets.creativeArea}
+						alt="Creative area"
+						className="absolute left-[14%] top-[calc(35vh_-_200px)] aspect-[116/56] w-[17vw] transition-[filter] duration-300 pc:left-auto pc:right-[20%] pc:top-[5vw] pc:w-[8vw]"
+					/>
 					<button
 						type="button"
 						onClick={onOpenYoutube}
